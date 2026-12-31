@@ -31,7 +31,7 @@
 param(
     [string] $AwsProfile = "bluegreen",
     [string] $Region     = "us-east-2",
-    [string] $GitHubRepo = "euron-tech/bluegreen_test",
+    [string] $GitHubRepo = "olcayer/bluegreen_test",
     [string] $ProjectName = "bluegreen",
     [string] $AlertEmail = "",
     [switch] $PreflightOnly,

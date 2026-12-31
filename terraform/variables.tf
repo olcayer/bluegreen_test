@@ -13,7 +13,7 @@ variable "project_name" {
 variable "github_repo" {
   description = "owner/repo that is allowed to deploy via GitHub OIDC."
   type        = string
-  default     = "euron-tech/bluegreen"
+  default = "olcayer/bluegreen_test"
 }
 
 variable "github_repo_immutable" {
@@ -26,7 +26,7 @@ variable "github_repo_immutable" {
     Leave as "" if your organisation still uses the classic form.
   EOT
   type        = string
-  default     = "euron-tech@174736499/bluegreen@1314977983"
+  default = "olcayer@149933886/bluegreen_test@1518750338"
 }
 
 variable "container_port" {

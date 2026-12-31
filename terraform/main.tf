@@ -297,8 +297,8 @@ resource "aws_iam_role" "github_actions" {
         # carries numeric IDs; some organisations already send the new form.
         StringLike = {
           "token.actions.githubusercontent.com:sub" = compact([
-            "repo:${var.github_repo}:*",
-            var.github_repo_immutable != "" ? "repo:${var.github_repo_immutable}:*" : ""
+            "repo:${var.github_repo}:ref:refs/heads/main",
+            var.github_repo_immutable != "" ? "repo:${var.github_repo_immutable}:ref:refs/heads/main" : ""
           ])
         }
       }
